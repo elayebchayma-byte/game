@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Game</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="game-wrap">
+  <div id="hud">
+    <span>SCORE: <span id="score">0</span></span>
+    <span>RECORD: <span id="best">0</span></span>
+    <span>LVL: <span id="lvl">1</span></span>
+  </div>
+
+  <div id="canvas-wrap">
+    <canvas id="c" width="400" height="400"></canvas>
+    <div id="overlay">
+      <h2>🐍 SNAKE</h2>
+      <p>Mange les pommes<br>Évite les murs</p>
+      <button id="start-btn">▶ JOUER</button>
+      <p id="score-msg"></p>
+    </div>
+  </div>
+
+  <div id="controls">
+    <div class="ctrl-row"><button class="ctrl-btn" id="btn-up">▲</button></div>
+    <div class="ctrl-row">
+      <button class="ctrl-btn" id="btn-left">◀</button>
+      <button class="ctrl-btn" id="btn-down">▼</button>
+      <button class="ctrl-btn" id="btn-right">▶</button>
+    </div>
+  </div>
+
+  <div id="speed-wrap">
+    VITESSE :
+    <button class="spd-btn active" id="s1">LENTE</button>
+    <button class="spd-btn" id="s2">NORMAL</button>
+    <button class="spd-btn" id="s3">RAPIDE</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
